@@ -11,7 +11,7 @@ export function FeaturedProjects() {
       <SectionHeader
         eyebrow="Selected work"
         title="Applied ML first. Products second."
-        description="AISE estimates skill and builds a learning path. The FWI predictor is a full train-and-serve pipeline. The Data Science lab is the algorithm ground truth. Software internships live in the archive."
+        description="AISE estimates skill. Student Performance Prediction is regression in Docker on Azure. The FWI predictor is the same loop on AWS. Live GitHub repos sit below so the public code stays current."
       />
       <div className="grid gap-6 md:grid-cols-2">
         {featured.map((project, index) => (

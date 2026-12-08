@@ -86,13 +86,13 @@ export const person: Person = {
   firstName: "Prakhar",
   title: "Machine Learning Engineer · AI & Software Developer",
   headline: "Machine Learning Engineer building predictive systems and applied AI products",
-  location: "Indore, MP, India",
+  location: "Anywhere in India",
   phone: "+91 9302927910",
-  bio: "Forward-thinking B.Tech CSE (AI & ML) candidate specializing in machine learning, statistical modeling, exploratory data analysis, and automated ML pipelines. I build, tune, and deploy predictive applications — then wrap them so people can actually use them. Seeking an entry-level Machine Learning or AI Engineer role to ship scalable intelligent systems.",
+  bio: "Machine Learning Engineer and B.Tech CSE (AI & ML) graduate with hands-on experience building, training, evaluating, and deploying production-ready models. I work across NLP, supervised and unsupervised learning, Docker, and cloud deploys on Microsoft Azure and AWS Elastic Beanstalk — turning structured and unstructured data into predictive pipelines and web services with Python, Scikit-Learn, Pandas, and Flask.",
   philosophy: [
     "I want to work as an AI/ML engineer first. Models, data quality, evaluation, and deployment are the craft. Software is the delivery layer — not the headline.",
-    "The scientific loop is the job: EDA, feature design, a honest baseline, hyperparameter search that fights overfitting, then a serving path. That is how the Algerian FWI predictor moved from a notebook into Flask on AWS Elastic Beanstalk, and how the Data Science repository became a lab for SVR, SVC, logistic and polynomial regression, and Naïve Bayes with GridSearchCV.",
-    "AISE (AI Skill Estimator) is the product expression of that loop: generate assessments with Gemini, score proficiency, speak a mock interview with a local LLM, and turn weaknesses into a study roadmap. I am looking for a team where that kind of applied intelligence is the work.",
+    "The scientific loop is the job: EDA, feature design, a honest baseline, hyperparameter search that fights overfitting, then a serving path. Student Performance Prediction is that loop in Docker on Azure. The Algerian FWI predictor is the same loop on Flask and AWS Elastic Beanstalk. The Data Science repository is the lab behind both — regression, classification, clustering, and NLP.",
+    "AISE (AI Skill Estimator) is the product expression of applied AI: generate assessments, score proficiency, run a local mock interview, and turn weaknesses into a study roadmap. I am open to ML and AI Engineer roles anywhere in India.",
   ],
   photo: "/images/profile.jpeg",
   resumeUrl: "/prakhar-khedekar-resume.pdf",
@@ -167,6 +167,46 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "student-performance-predictor",
+    title: "Student Performance Prediction System",
+    tagline:
+      "Regression model that predicts academic performance from demographic and study factors, served with Flask, Docker, and Azure.",
+    role: "Machine Learning Engineer",
+    timeline: "2026",
+    techStack: [
+      "Python",
+      "scikit-learn",
+      "Multiple Linear Regression",
+      "Flask",
+      "Docker",
+      "Microsoft Azure",
+    ],
+    githubUrl: null,
+    liveUrl: null,
+    coverImage: "/images/projects/student.jpg",
+    featured: true,
+    problemStatement:
+      "Academic performance is usually discussed after results land, not while study habits and demographics still explain the outcome. A usable predictor needs cleaned inputs, a tuned regression model, and a web service someone can query — not a notebook that only the author can rerun.",
+    technicalApproach:
+      "I engineered an end-to-end regression application on demographic and study factors. The pipeline covers exploratory analysis, missing-value imputation, feature scaling, and hyperparameter tuning in Scikit-Learn, then a Flask interface that accepts a single student profile and returns a performance estimate. The service is containerized with Docker and deployed to Microsoft Azure so the model and the runtime travel together.",
+    architectureNotes: [
+      "EDA → imputation → scaling → Multiple Linear Regression → tune",
+      "Flask form collects demographic and study features in training order",
+      "Docker image packages the model artifact and the web process",
+      "Azure hosts the container so inference is not tied to a local notebook",
+    ],
+    results: [
+      "Shipped a regression product from raw student factors to a hosted prediction service.",
+      "Practiced the resume stack I want in an ML role: Scikit-Learn, Flask, Docker, Azure.",
+      "Kept preprocessing and serving aligned so a missing-value or scale mismatch cannot silently drift the score.",
+    ],
+    metrics: [
+      { label: "Model", value: "Multiple linear regression" },
+      { label: "Serving", value: "Flask + Docker" },
+      { label: "Cloud", value: "Microsoft Azure" },
+    ],
+  },
+  {
     slug: "algerian-fwi-predictor",
     title: "Algerian Forest Fire FWI Predictor",
     tagline:
@@ -209,9 +249,9 @@ export const projects: Project[] = [
   },
   {
     slug: "data-science-studio",
-    title: "Data Science & ML Course Lab",
+    title: "Data Science & Machine Learning Lab",
     tagline:
-      "Open implementations of core algorithms — SVR, SVC, logistic/polynomial regression, Naïve Bayes — with GridSearchCV.",
+      "Documented implementations of supervised learning, clustering, and NLP, with GridSearchCV and RandomizedSearchCV.",
     role: "ML Practitioner",
     timeline: "2026",
     techStack: [
@@ -321,13 +361,13 @@ export const techStack: TechCategory[] = [
   {
     name: "Machine Learning & AI",
     items: [
-      "Supervised Learning",
-      "Linear / Polynomial / Logistic Regression",
-      "SVR & SVC",
-      "Naïve Bayes",
-      "Hyperparameter Tuning",
-      "EDA",
-      "LLM apps (Gemini, Ollama)",
+      "Multiple Linear / Logistic / Polynomial Regression",
+      "Decision Trees, Random Forest, AdaBoost, Gradient Boosting",
+      "SVR, SVC, Naïve Bayes, KNN",
+      "PCA, K-Means, DBSCAN",
+      "NLP & text preprocessing",
+      "GridSearchCV / RandomizedSearchCV",
+      "EDA, scaling, evaluation metrics",
     ],
   },
   {
@@ -338,20 +378,20 @@ export const techStack: TechCategory[] = [
       "NumPy",
       "Flask",
       "Streamlit",
-      "Seaborn",
       "Matplotlib",
+      "Seaborn",
     ],
   },
   {
     name: "Data, Cloud & Software",
     items: [
       "Python",
-      "SQL / MySQL",
+      "Docker",
+      "Microsoft Azure",
       "AWS Elastic Beanstalk",
       "Git & GitHub",
-      "Power BI",
-      "Tableau",
-      "MS Excel (Advanced)",
+      "SQL / MySQL",
+      "Power BI, Tableau, Excel",
       "Java (supporting)",
     ],
   },
@@ -454,7 +494,7 @@ export const certifications: Certification[] = [
 export const site = {
   name: "Prakhar Khedekar",
   description:
-    "Portfolio of Prakhar Khedekar (coderkhede) — Machine Learning Engineer and B.Tech CSE (AI/ML) candidate. Predictive pipelines, AISE skill estimation, and applied AI products.",
+    "Portfolio of Prakhar Khedekar (coderkhede) — Machine Learning Engineer. Predictive pipelines, NLP, Docker, Azure, AWS, and applied AI products. Open to roles anywhere in India.",
   url: "https://prakharkhedekar.dev",
   ogImage: "/images/og.png",
 };

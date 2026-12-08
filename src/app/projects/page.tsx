@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import { projects } from "@/data/portfolio";
 import { ProjectCard } from "@/components/ProjectCard";
 import { FadeIn } from "@/components/FadeIn";
+import { LiveGitHub } from "@/components/LiveGitHub";
 
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "ML and AI case studies from Prakhar Khedekar — AISE skill estimator, FWI predictor, data science lab, and supporting Java work.",
+    "ML and AI case studies plus a live list of public GitHub repositories from Prakhar Khedekar (coderkhede).",
 };
 
 export default function ProjectsPage() {
@@ -20,7 +21,7 @@ export default function ProjectsPage() {
           Models, pipelines, then product.
         </h1>
         <p className="mt-4 max-w-2xl text-mist">
-          Featured work is machine learning and applied AI. The hotel system is supporting SDE evidence from the Java internship. Public code lives under{" "}
+          Featured work is machine learning and applied AI. Below that, public repositories are loaded live from{" "}
           <a
             href="https://github.com/coderkhede"
             className="text-frost underline-offset-4 hover:underline"
@@ -43,6 +44,7 @@ export default function ProjectsPage() {
           </FadeIn>
         ))}
       </div>
+      <LiveGitHub embedded />
     </div>
   );
 }
